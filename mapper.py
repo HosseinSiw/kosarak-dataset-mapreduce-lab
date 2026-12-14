@@ -1,0 +1,1 @@
+/tmp/hadoop-hossein/mapred/local/job_local597301448_0001_79271ecc-0bbe-4770-8c14-6c49b6268e94/mapper.py

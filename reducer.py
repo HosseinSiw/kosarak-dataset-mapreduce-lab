@@ -1,0 +1,1 @@
+/tmp/hadoop-hossein/mapred/local/job_local597301448_0001_6e5ea2cf-e478-42b3-ba15-09910fa8c910/reducer.py

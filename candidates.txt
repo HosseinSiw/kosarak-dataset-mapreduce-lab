@@ -1,0 +1,1 @@
+/tmp/hadoop-hossein/mapred/local/job_local597301448_0001_bb0bdce3-e229-460a-add5-b108a490fe12/candidates_2.txt

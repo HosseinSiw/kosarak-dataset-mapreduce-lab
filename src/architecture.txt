@@ -1,0 +1,21 @@
+              Driver (Python)
+                    |
+          Generate Candidates
+                    |
+              Hadoop Job
+                    |
+             +------+------+
+             |             |
+           Mapper        Mapper
+             |             |
+             +------+------+
+                    |
+                 Combiner
+                    |
+                 Reducer
+                    |
+             Frequent Itemsets
+                    |
+             Next Iteration
+
+
