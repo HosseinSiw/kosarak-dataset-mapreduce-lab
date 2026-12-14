@@ -1,5 +1,6 @@
 # Map reduce based Aprioi Algorithm by using Kosarak dataset
-### Prof Dr Zamani
+### Prof: Dr Zamani
 ### Course: Big Data Analysis
 ### Student: Hossein Siadati 
-<br/>
+<hr/>
+
